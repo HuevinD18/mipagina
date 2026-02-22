@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yo</title>
+
+<style>
+
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#cfe2f3;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#0f172a;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    backdrop-filter:blur(6px);
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.7)),
+        url("fondo.jpg") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:1.2rem;
+}
+
+/* ===== SECCIONES ===== */
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+    font-size:2.2rem;
+}
+
+/* ===== SOBRE MI ===== */
+.sobre-container{
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.sobre-img{
+    flex:1;
+}
+
+.sobre-img img{
+    width:60%;
+    max-width:320px;
+    border-radius:18px;
+    display:block;
+    margin:auto;
+    box-shadow:0 18px 35px rgba(0,0,0,0.15);
+}
+
+
+.sobre-text{
+    flex:1;
+    font-size:1.5rem;
+}
+
+/* ===== SERVICIOS ===== */
+.servicios-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:40px;
+}
+
+.card{
+    background:#f7fff4;
+    padding:40px 30px;
+    border-radius:16px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:0.35s;
+    min-height:380px;           /* ⬅️ MÁS ALTOS */
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    text-align:center;
+}
+.card img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:10%;
+    margin:0 auto 20px auto; /*centrar*/
+    display:block;
+}
+
+
+.card h3{
+    margin-bottom:25px;
+    font-size:1.5rem;
+}
+
+.card p{
+    font-size:1.05rem;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+
+/* ===== PORTAFOLIO ===== */
+.portafolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.portafolio-item{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+}
+
+.portafolio-item img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.portafolio-item p{
+    margin-top:8px;
+}
+
+    /* Spotify */
+.music-card iframe{
+    width:100%;
+    border:none;
+    flex-shrink:0;3
+}
+
+/* YouTube */
+.portafolio-item iframe:not(.spotify){
+    width:100%;
+    height:340px;
+    border:none;
+}
+
+
+.music-card{
+    min-height:450px;
+}
+
+
+.music-card p,
+.music-card h4{
+    color:#3f3f3f;
+}
+
+.portafolio-item div{
+    padding:18px 22px;
+}
+
+footer p{
+    opacity:0.85;
+    font-style:italic;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#0f172a;
+    color:white;
+    padding:50px 10%;
+    margin-top:80px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+footer h3{
+    margin-bottom:15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.4rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Kev</h2>
+    <ul>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#servicios">Más de mí</a></li>
+        <li><a href="#portafolio">Mis gustos</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div>
+        <h1>Hola, soy Kev</h1>
+        <p><strong>Mi pagina personal</strong></p>
+    </div>
+</div>
+
+<section id="sobre">
+    <h2 class="section-title">Sobre mí</h2>
+    <div class="sobre-container">
+        <div class="sobre-img">
+            <img src="io.jpeg">
+        </div>
+        <div class="sobre-text">
+            <p>
+                Estudio ingeniería electrónica porque me gusta la tecnología.<br><br>
+                Vivo en San José del Pacífico, por lo cual siempre me va a gustar el frío.
+                Mi color favorito es el azul y me gustan los mapaches.<br><br>
+                Me gusta dibujar, escribir y pienso que la música
+                siempre va a ser la solución.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<section id="servicios">
+    <h2 class="section-title">Más de mí</h2>
+    <div class="servicios-grid">
+        <div class="card">
+            <h3>Sasha</h3>
+            <img src="Sasha.jpeg" alt="Sasha">
+            <p>
+                Mi confiable compañera y con quien siempre quiero estar
+            </p>
+        </div>
+        <div class="card">
+            <h3>Mis Papás</h3>
+            <img src="Pap%C3%A1s.jpeg" alt="Papas">
+            <p>
+                Gracias a ellos soy quien soy, son mi razón de seguir adelante
+                y de no rendirme. Las personas que mas quiero en este mundo.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Mis hobbies</h3>
+            <img src="dibujos.jpeg" alt="Papas">
+            <p>
+                Me gusta pasar el tiempo dibujando y escuchando música. Me gusta 
+                ver el resultado final de mis dibujos.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="portafolio">
+    <h2 class="section-title">Mis Gustos</h2>
+    <div class="portafolio-grid">
+        <div class="portafolio-item music-card">
+           <iframe class="spotify"
+            src="https://open.spotify.com/embed/track/45mVT3DCE7AATXgESSdfee"
+            width="100%" height="352" loading="lazy">
+            </iframe>
+
+    <div>
+        
+        <h4>Mi canción favorita</h4>
+        <p>
+            Don't You Worry Baby — Aunque cualquier dia puede cambiar mi canción
+            favorita
+        </p>
+    </div>
+</div>
+
+        <div class="portafolio-item">
+            <iframe width="560" height="315" 
+                    src="https://www.youtube.com/embed/2K85FH6vahQ?si=qxDD_BnimUmY3QON" 
+                    title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <div>
+        <h4>Mi serie favorita</h4>
+        <p>
+            Arcane, la mejor serie de Netflix. Todos deben verla al menos una vez.
+        </p>
+    </div>
+</div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h3>Kev</h3>
+            <p>No impoorta que hayas hecho en el pasado nunca es tarde para construir algo nuevo.</p>
+        </div>
+        <div>
+            <h3>Redes</h3>
+            <p>Instagram</p> <p>https://www.instagram.com/kevs18_?igsh=bjM0aDByNjV5NHY5</p>
+            
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
